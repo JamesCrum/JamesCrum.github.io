@@ -115,6 +115,8 @@ h1 {
 }
 
 .titles { margin: 0 0 0.9rem; font-size: 1.15rem; font-weight: 700; }
+.summary { margin: 0 0 1.1rem; max-width: 44rem; font-size: 1.05rem; line-height: 1.55; }
+.summary a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
 
 .dek { margin: 0 0 1rem; max-width: 40rem; }
 
